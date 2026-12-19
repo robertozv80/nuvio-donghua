@@ -1,0 +1,136 @@
+{
+  "metas": [
+    {
+      "id": "tt28210907",
+      "type": "series",
+      "name": "Cien mil años en refinación de Qi",
+      "poster": "https://image.tmdb.org/t/p/w500/dZF7DTXgyoyshdALJLOrQ9Zj4Xz.jpg"
+    },
+    {
+      "id": "tt43685621",
+      "type": "series",
+      "name": "Beyond the timescape",
+      "poster": "https://image.tmdb.org/t/p/w500/fVMYMnuCXeliKiFsCNriFD81G2G.jpg"
+    },
+    {
+      "id": "tmdb:330150",
+      "type": "series",
+      "name": "Necromancer, King of the scourge (IA)",
+      "poster": "https://image.tmdb.org/t/p/w500/ilZGpUOCjXAhVqf2Xg9Lgu4V55A.jpg"
+    },
+    {
+      "id": "tt12879782",
+      "type": "series",
+      "name": "A Record of a Mortal's Journey to Immortality",
+      "poster": "https://image.tmdb.org/t/p/w500/u1VRjvvCIVwb1MUhoxSAUimhoKZ.jpg"
+    },
+    {
+      "id": "tmdb:326695",
+      "type": "series",
+      "name": "A Good Day to Ascend",
+      "poster": "https://image.tmdb.org/t/p/w500/5NKojVuw2Jf0dT9nSgGPlLiBQV5.jpg"
+    },
+    {
+      "id": "tmdb:329040",
+      "type": "series",
+      "name": "Ascension on a Chosen Day",
+      "poster": "https://image.tmdb.org/t/p/w500/kAugcU2fAvWU1V5Q90Ulcb6wtOg.jpg"
+    },
+    {
+      "id": "tmdb:341537",
+      "type": "series",
+      "name": "A New Way for Sanctification",
+      "poster": "https://image.tmdb.org/t/p/w500/eFGaDCJAxOgc2HwaE8SydYUf59l.jpg"
+    },
+    {
+      "id": "tt29007226",
+      "type": "series",
+      "name": "The First Order",
+      "poster": "https://image.tmdb.org/t/p/w500/9MUyDtj7mmWMFmTgIMVm6AzcNOx.jpg"
+    },
+    {
+      "id": "tmdb:107116",
+      "type": "series",
+      "name": "Supreme God Emperor",
+      "poster": "https://image.tmdb.org/t/p/w500/8vmZErkbw5d5iwXHO23zVmvixOB.jpg"
+    },
+    {
+      "id": "tt15816496",
+      "type": "series",
+      "name": "Against The Sky Supreme",
+      "poster": "https://image.tmdb.org/t/p/w500/6QnS1gfGaaLGkamcmngBc3sIIkH.jpg"
+    },
+    {
+      "id": "tmdb:259844",
+      "type": "series",
+      "name": "Lingwu Continent",
+      "poster": "https://image.tmdb.org/t/p/w500/dKm6tbjFXdgOODSfBMzqbQNoL9y.jpg"
+    },
+    {
+      "id": "tt28022382",
+      "type": "series",
+      "name": "Combat Continent 2",
+      "poster": "https://image.tmdb.org/t/p/w500/kVlTNqhSVRHudCRTjSJbBGmAZby.jpg"
+    },
+    {
+      "id": "tt27497430",
+      "type": "series",
+      "name": "El cazador de demonios",
+      "poster": "https://image.tmdb.org/t/p/w500/lxMoH2KB1cXNcxS290AYdFVF9LK.jpg"
+    },
+    {
+      "id": "tt27497198",
+      "type": "series",
+      "name": "El Gran Maestro",
+      "poster": "https://image.tmdb.org/t/p/w500/e9kdsUK01YSa8Ou5tO72QJ0830X.jpg"
+    },
+    {
+      "id": "tt28651453",
+      "type": "series",
+      "name": "Dinastía de Jade",
+      "poster": "https://image.tmdb.org/t/p/w500/qhE3JmBg9aSxB4h1vr84Uc10gjJ.jpg"
+    },
+    {
+      "id": "tmdb:261305",
+      "type": "series",
+      "name": "Dao of the Bizarre Immortal",
+      "poster": "https://image.tmdb.org/t/p/w500/wykPq7U3KZoeE1G1qp6Ub3KynQg.jpg"
+    },
+    {
+      "id": "tmdb:297921",
+      "type": "series",
+      "name": "Warriors Brisk in Snow",
+      "poster": "https://image.tmdb.org/t/p/w500/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg"
+    },
+    {
+      "id": "tt27517921",
+      "type": "series",
+      "name": "Against The Gods",
+      "poster": "https://image.tmdb.org/t/p/w500/xORt4bvPxAlRPddiwIjq8YF8Gbq.jpg"
+    },
+    {
+      "id": "tmdb:297924",
+      "type": "series",
+      "name": "The Guardian of Daxia",
+      "poster": "https://image.tmdb.org/t/p/w500/hHADybBuDQwRjbSKcdN473iHW1W.jpg"
+    },
+    {
+      "id": "tmdb:323839",
+      "type": "series",
+      "name": "Oriental Martial Academy",
+      "poster": "https://image.tmdb.org/t/p/w500/rRQsMDzjjSWGBxSnDJBjyF4owny.jpg"
+    },
+    {
+      "id": "tt13695606",
+      "type": "series",
+      "name": "Una Voluntad Eterna",
+      "poster": "https://image.tmdb.org/t/p/w500/jgeAAUyACa4KIdOPafFlWas3em5.jpg"
+    },
+    {
+      "id": "tmdb:297923",
+      "type": "series",
+      "name": "Spirit Realm Walker",
+      "poster": "https://image.tmdb.org/t/p/w500/l1HU17a5UbK5YufHw8jGSimvnW4.jpg"
+    }
+  ]
+}
